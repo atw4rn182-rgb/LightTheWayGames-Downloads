@@ -1,0 +1,12 @@
+# Release binaries are uploaded to GitHub Releases, never committed.
+*.apk
+*.zip
+*.exe
+*.keystore
+*.jks
+*.pem
+*.p12
+
+# Local scratch
+Thumbs.db
+.DS_Store
